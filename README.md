@@ -1,6 +1,6 @@
-# Ball Brawl – Privacy Policy
+# Ball Duello – Privacy Policy
 
-The privacy policy page for **Ball Brawl**, a mobile game by RH Games, in English and Turkish.
+The privacy policy page for **Ball Duello**, a mobile game by RH Games, in English and Turkish.
 
 The page is `index.html` and is served with GitHub Pages. Its URL is the one entered in the Google Play Console.
 
